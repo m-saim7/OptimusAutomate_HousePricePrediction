@@ -90,7 +90,7 @@ The models are evaluated using:
 ```
 OptimusAutomate_HousePricePrediction/
 │
-├── House_Price_Prediction_Assignment.ipynb
+├── House_Price_Prediction.ipynb
 ├── data.csv
 ├── README.md
 └── requirements.txt
